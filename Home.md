@@ -13,6 +13,7 @@
     1. Rescale(or resize) in many filters: nearest, bicubic, lanczos, B-Splie.
     1. Tone mapping (HDRi) for Drago and Reinhard
     1. Kernel matrix filters
+    1. Contrast, Gamma, Bright control.
     1. Draws Fl_Widget to Fl_RGB_Image easily.
     1. Make blurred Fl_Widget image to Fl_RGB_Image as you can use in background blurred image for beautiful GUI.
 
