@@ -31,3 +31,12 @@
 
 * Some algorithms from FreeImage3 library
 * Desinged for FLTK, and it follows FLTK License.
+
+## For Rasberry Pi 3 users:
+
+* It should be possible to build with modified Makefile from Makefile.gcc.
+     1. Make sure already built fltk-1.3.4-2-ts for your Rasberry Pi3 in your board.
+     1. Copy Makefile.gcc to Makefile, then open Makefile with vim.
+     1. Just remove -mavx in line of "CPUARCHOPT =" ( line 41 ).
+     1. Write file and exit with ( wq command ) in vim.
+     1. Just run a "make" in your shell.
