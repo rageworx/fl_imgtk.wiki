@@ -32,6 +32,16 @@
 * Some algorithms from FreeImage3 library
 * Desinged for FLTK, and it follows FLTK License.
 
+## Color format issue
+
+* FLTK has indexed color within 255 from 0, like FL_BLACK, FL_WHITE or FL_xx .
+* fl_imgtk don't convert colors !
+* fl_imgtk only has this byte orders to expression color space : 0xRRGGBBAA.
+* If you want to convert color space from index, use `Fl::get_color();`, and refer to `fl_cmap.h`.
+* When you got 24bit color from `Fl::get_color()`, then need to do this
+    ` uint32_t flimgtk_color = Fl::get_color( FL_RED ) | 0x000000FF; `
+* Always fltk returns non-alpha mask, but fl_imgtk matter alpha depth, 0x00 to 0xFF.
+
 ## For Raspberry Pi 3 users:
 
 * It should be possible to build with modified Makefile from Makefile.gcc.
